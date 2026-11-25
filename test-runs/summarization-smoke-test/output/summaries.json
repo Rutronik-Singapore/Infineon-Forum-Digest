@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "summaries": [
+    {
+      "canonical_discussion_url": "https://community.infineon.com/t5/AIROC-Bluetooth/CYW20721-AUDIO-WATCH-BLE-Stays-in-Connection-State-After-a-Missed-Connection/td-p/1276926",
+      "source_text_sha256": "8917bfb725343e5dce7c5bbd150b18ee2c368caf3081062bb44339bfd77aa3cb",
+      "ai_summary": "The author reports a BLE recovery problem on the CYW920721M2EVK using the Audio-Watch example, 20721B2 release-v4.7.0, and btsdk-include release-v4.9.3. After a 0x08 connection timeout and reconnection at the range edge, a HCI_LE_Connection_Update of 108-120 / 600 is sent, but no LE Connection Update Complete event occurs. The controller remains connected and reports advertising enable success, yet is undiscoverable until rebooted. The author requests reproduction and confirmation of an existing solution.",
+      "imported_at": "2026-11-24T15:12:58.938+08:00"
+    },
+    {
+      "canonical_discussion_url": "https://community.infineon.com/t5/IGBT/FZ675R65KE4%E3%81%AELTspice%E5%AF%BE%E5%BF%9CSPICE%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E6%8F%90%E4%BE%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/td-p/1292159",
+      "source_text_sha256": "77f55c1beae6eaf5905ff468346ddbbd98e0e03c6510da0637a623c0e31b8c2b",
+      "ai_summary": "The author requests an LTspice-compatible SPICE model for the 6.5 kV FZ675R65KE4 IGBT for university research on static and dynamic voltage sharing in two series-connected devices. Their simulation evaluates balancing resistors and RC snubbers for reducing voltage imbalance. They ask for a public download location or possible research-use provision of a non-public model, preferably one considering leakage current, parasitic capacitance, and switching characteristics.",
+      "imported_at": "2026-11-24T15:12:58.938+08:00"
+    },
+    {
+      "canonical_discussion_url": "https://community.infineon.com/t5/PSOC-Control-C3/PSC3M5-J-Link-programming-fails-when-alternating-IAR-and-VS-Code-ModusToolbox-V9/td-p/1291553",
+      "source_text_sha256": "3c54c0d5f7db83316a808f59fcac12e053b470c19b3feec8ae1ba0a7cc32974f",
+      "ai_summary": "The author reports that programming the unmodified KIT_PSC3M5_CC2 Hello World project with VS Code and ModusToolbox 3.9 fails after an IAR EWARM 9.70.4 download when using SEGGER J-Link V9.94 or V9.96; V9.36 works. Programming fails at 0x32000200 after a reported erase, leaving flash partly programmed and the target in lockup. They request investigation and correction of the PSC3 flash algorithm for future J-Link releases.",
+      "imported_at": "2026-11-24T15:12:58.938+08:00"
+    },
+    {
+      "canonical_discussion_url": "https://community.infineon.com/t5/USB-superspeed-peripherals/CYUSB3014-GPIF-II-FPGA-driven-PCLK-tCO-tCFLG-test-load-PCLK-input-jitter-Tr-Tf/td-p/1292141",
+      "source_text_sha256": "aa0b0848c4536f944b1d062cb570a43ecb02a97c539149673635de6bfab9f4e1",
+      "ai_summary": "The author seeks GPIF II timing clarification for a CYUSB3014-BZXI using a 32-bit synchronous Slave FIFO at VIO1 = 1.8 V with FPGA-driven PCLK at 80 MHz, referencing datasheet 001-52136. They ask how the 50 ohm tCO/tCFLG test load and any capacitance are defined, whether FPGA-driven PCLK has jitter limits beyond tCLKH/tCLKL, and how the 2.5 ns Table 11 Tr/Tf maximum is measured and applies at 80 MHz.",
+      "imported_at": "2026-11-24T15:12:58.938+08:00"
+    },
+    {
+      "canonical_discussion_url": "https://community.infineon.com/t5/USB-superspeed-peripherals/FX20/td-p/1290536",
+      "source_text_sha256": "7c2093cdcebea5bc3666e6d8919475585e5e3f657a9eda925ceb7d145fd86217",
+      "ai_summary": "The author asks why I2S1 does not provide RXWS and RXMCLK pins and whether I2S1 can independently receive audio.",
+      "imported_at": "2026-11-24T15:12:58.938+08:00"
+    }
+  ]
+}

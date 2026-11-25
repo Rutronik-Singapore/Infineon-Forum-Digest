@@ -1,0 +1,24 @@
+
+# Dependencies
+node_modules/
+
+# Local backups
+backup/
+
+# Runtime collector, summary and review data
+output/*
+
+# Generated AI workspace data
+agent-workspace/pending-summaries.json
+agent-workspace/summary-submission.json
+agent-workspace/submission-archive/
+
+# Temporary files and recovery artifacts
+*.lock
+*.tmp
+*.backup
+
+# Editor and operating-system artifacts
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,22 @@
+{
+  "name": "infineon-forum-digest",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Persistent Infineon Developer Community discussion collector and FAE review application.",
+  "type": "module",
+  "scripts": {
+    "collect:persistent": "node src/persistent-index.js",
+    "review": "node src/review-server.js",
+    "summaries:prepare": "node src/prepare-summaries.js",
+    "summaries:import": "node src/import-summaries.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "playwright": "^1.58.0"
+  }
+}

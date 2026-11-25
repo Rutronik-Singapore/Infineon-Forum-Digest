@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://infineon-forum-digest.local/schemas/summary-submission.schema.json",
+  "title": "Infineon Forum Digest summary submission",
+  "description": "Structural contract for an AI-produced summary batch. URL/fingerprint matching and duplicate-URL checks against the prepared batch are importer responsibilities.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "batch_id",
+    "summaries"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "batch_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summaries": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "canonical_discussion_url",
+          "source_text_sha256",
+          "ai_summary"
+        ],
+        "properties": {
+          "canonical_discussion_url": {
+            "type": "string",
+            "minLength": 1,
+            "format": "uri"
+          },
+          "source_text_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "ai_summary": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      }
+    }
+  },
+  "$comment": "uniqueItems rejects exact duplicate objects only. The submission contract prohibits duplicate canonical_discussion_url values, which the future deterministic importer must enforce explicitly."
+}

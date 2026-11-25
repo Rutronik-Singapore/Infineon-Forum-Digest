@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "initialized": true,
+  "checkpoint_url": "https://community.infineon.com/t5/AIROC-Bluetooth/920721M2EVK-Audio-Watch-example-Sleep-Current/td-p/1253363",
+  "last_successful_collection_at": "2026-11-24T10:20:31.748+08:00",
+  "records": [
+    {
+      "originating_page": 3,
+      "position": 6,
+      "topic": {
+        "value": "USB superspeed peripherals",
+        "state": "extracted"
+      },
+      "discussion_status": {
+        "value": null,
+        "state": "absent"
+      },
+      "title": {
+        "value": "FX20",
+        "state": "extracted"
+      },
+      "posted_date": {
+        "value": "15 Nov 2026",
+        "state": "extracted"
+      },
+      "author": {
+        "value": "Member091959",
+        "state": "extracted"
+      },
+      "discussion_url": {
+        "value": "https://community.infineon.com/t5/USB-superspeed-peripherals/FX20/td-p/1290536",
+        "state": "extracted"
+      },
+      "exclude_from_digest": false,
+      "original_post": {
+        "text": "Hi,\n\nI2S1为什么没有RXWS和RXMCLK引脚，I2S1能独立接收音频吗 ?\n\n ",
+        "html": "\n\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t<p>Hi,</p>\n<p>I2S1为什么没有RXWS和RXMCLK引脚，I2S1能独立接收音频吗 ?</p>\n<p><span class=\"lia-inline-image-display-wrapper lia-image-align-inline\" image-alt=\"Member091959_0-1794811739104.png\" style=\"width: 400px;\"><span class=\"lia-message-image-wrapper\"><img src=\"/t5/image/serverpage/image-id/161637iBB3540141021937E/image-size/medium?v=v2&amp;px=400\" role=\"button\" title=\"Member091959_0-1794811739104.png\" alt=\"Member091959_0-1794811739104.png\" li-image-url=\"https://community.infineon.com/t5/image/serverpage/image-id/161637iBB3540141021937E?v=v2\" li-image-display-id=\"'161637iBB3540141021937E'\" li-message-uid=\"'1290536'\" li-messages-message-image=\"true\" li-bindable=\"\" class=\"lia-media-image\" tabindex=\"0\" li-bypass-lightbox-when-linked=\"true\" li-use-hover-links=\"false\" li-compiled=\"true\"><!----></span></span></p>\n<p>&nbsp;</p>\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\n\t\t",
+        "state": "extracted",
+        "selector": "main .lia-message-view-wrapper .lia-message-body-content"
+      },
+      "collection_status": "complete",
+      "first_extracted_at": "2026-11-23T15:16:45.238+08:00",
+      "last_extracted_at": "2026-11-24T10:20:31.748+08:00"
+    },
+    {
+      "originating_page": 2,
+      "position": 10,
+      "topic": {
+        "value": "IGBT",
+        "state": "extracted"
+      },
+      "discussion_status": {
+        "value": null,
+        "state": "absent"
+      },
+      "title": {
+        "value": "FZ675R65KE4のLTspice対応SPICEモデルの提供について",
+        "state": "extracted"
+      },
+      "posted_date": {
+        "value": "22 Nov 2026",
+        "state": "extracted"
+      },
+      "author": {
+        "value": "Member057965",
+        "state": "extracted"
+      },
+      "discussion_url": {
+        "value": "https://community.infineon.com/t5/IGBT/FZ675R65KE4%E3%81%AELTspice%E5%AF%BE%E5%BF%9CSPICE%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E6%8F%90%E4%BE%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/td-p/1292159",
+        "state": "extracted"
+      },
+      "exclude_from_digest": false,
+      "original_post": {
+        "text": "Infineonサポートチームの皆様\n\n現在、大学の卒業研究において、IGBTの直列接続時における静的・動的電圧分担について研究しています。\n\n研究では、6.5 kV耐圧IGBT「FZ675R65KE4」を2直列に接続し、均圧抵抗およびRCスナバによる電圧不均衡の抑制効果をシミュレーションで評価しています。\n\nそこで、FZ675R65KE4について、LTspiceで使用可能なSPICEモデルが提供されているかお伺いしたいです。\n\n公開されているモデルがある場合は、ダウンロード先をご教示いただけますでしょうか。\n\nまた、公開されていない場合でも、研究用途としてモデルをご提供いただくことは可能でしょうか。\n\n可能であれば、漏れ電流や寄生容量、スイッチング特性を考慮したモデルを希望しています。\n\nお忙しいところ恐れ入りますが、ご回答いただけますと幸いです。\n\nよろしくお願いいたします。",
+        "html": "\n\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t<p data-pm-slice=\"1 1 []\"><span>Infineonサポートチームの皆様</span></p>\n<p><span>現在、大学の卒業研究において、IGBTの直列接続時における静的・動的電圧分担について研究しています。</span></p>\n<p><span>研究では、6.5 kV耐圧IGBT「FZ675R65KE4」を2直列に接続し、均圧抵抗およびRCスナバによる電圧不均衡の抑制効果をシミュレーションで評価しています。</span></p>\n<p><span>そこで、FZ675R65KE4について、LTspiceで使用可能なSPICEモデルが提供されているかお伺いしたいです。</span></p>\n<p><span>公開されているモデルがある場合は、ダウンロード先をご教示いただけますでしょうか。</span></p>\n<p><span>また、公開されていない場合でも、研究用途としてモデルをご提供いただくことは可能でしょうか。</span></p>\n<p><span>可能であれば、漏れ電流や寄生容量、スイッチング特性を考慮したモデルを希望しています。</span></p>\n<p><span>お忙しいところ恐れ入りますが、ご回答いただけますと幸いです。</span></p>\n<p><span>よろしくお願いいたします。</span></p>\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\n\t\t",
+        "state": "extracted",
+        "selector": "main .lia-message-view-wrapper .lia-message-body-content"
+      },
+      "collection_status": "complete",
+      "first_extracted_at": "2026-11-23T14:47:05.996+08:00",
+      "last_extracted_at": "2026-11-23T15:16:45.238+08:00"
+    },
+    {
+      "originating_page": 3,
+      "position": 7,
+      "topic": {
+        "value": "AIROC™ Bluetooth",
+        "state": "extracted"
+      },
+      "discussion_status": {
+        "value": null,
+        "state": "absent"
+      },
+      "title": {
+        "value": "[CYW20721/AUDIO-WATCH] BLE Stays in Connection State After a Missed Connection Update, Silently Stopping Advertising",
+        "state": "extracted"
+      },
+      "posted_date": {
+        "value": "8 Oct 2026",
+        "state": "extracted"
+      },
+      "author": {
+        "value": "Member069143",
+        "state": "extracted"
+      },
+      "discussion_url": {
+        "value": "https://community.infineon.com/t5/AIROC-Bluetooth/CYW20721-AUDIO-WATCH-BLE-Stays-in-Connection-State-After-a-Missed-Connection/td-p/1276926",
+        "state": "extracted"
+      },
+      "exclude_from_digest": false,
+      "original_post": {
+        "text": "Hi\n\nI found out a BLE connection Issue \n\nApplication: Audio-Watch example + the attached diff code \n\nHW: CYW920721M2EVK\n\nSDK : 20721B2 release-v4.7.0, btsdk-include release-v4.9.3\n\ndiff code : It simply does advertise on when BLE connection is disconnected.\n\n \n\nIssue Reproduce path \n\nConnect the phone over BLE, then move away until the link drops (0x08 Connection Timeout).\nWalk back toward the device while the phone keeps trying to reconnect.\nThe link is established at the edge of range, and the device sends HCI_LE_Connection_Update (108–120 / 600) immediately.\nThe phone accepts and applies the new parameters at the instant. The CYW20721 controller never raises LE Connection Update Complete.\nThe CYW20721 controller stays in the connection state. It returns Success to the host's advertising enable, yet no phone can discover it.\nTo recover from the issue,  Only rebooting the 20721 device does.\n\nThe next table is an analysis of BT Spy log\n\n \n\nIt looks like 20721 is stuck after HCI_LE_Update_LL_Connection_Paramters\n\nCould  you check and reproduce this issue on your side?\n\nOr this issue already has a solution, Please let me know.\n\nThank you\n\nRegards",
+        "html": "\n\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t<p>Hi</p>\n<p>I found out a BLE connection Issue&nbsp;</p>\n<p>Application: Audio-Watch example + the attached diff code&nbsp;</p>\n<p>HW: CYW920721M2EVK</p>\n<p>SDK : 20721B2 release-v4.7.0, btsdk-include release-v4.9.3</p>\n<p>diff code : It simply does advertise on when BLE connection is disconnected.</p>\n<p>&nbsp;</p>\n<p>Issue Reproduce path&nbsp;</p>\n<ol>\n<li><span>Connect the phone over BLE, then move away until the link drops (0x08 Connection Timeout).</span></li>\n<li><span>Walk back toward the device while the phone keeps trying to reconnect.</span></li>\n<li><span>The link is established at the edge of range, and the device sends </span>HCI_LE_Connection_Update<span> (108–120 / 600) immediately.</span></li>\n<li><span>The phone accepts and applies the new parameters at the instant. The CYW20721 controller never raises </span>LE Connection Update Complete<span>.</span></li>\n<li><span>The CYW20721 controller stays in the connection state. It returns Success to the host's advertising enable, yet no phone can discover it.</span></li>\n<li><span>To recover from the issue,&nbsp; Only rebooting the 20721 device does.</span></li>\n</ol>\n<p><span>The next table is an analysis of BT Spy log</span></p>\n<p><span class=\"lia-inline-image-display-wrapper lia-image-align-inline\" image-alt=\"Member069143_0-1791443812715.png\" style=\"width: 400px;\"><span class=\"lia-message-image-wrapper\"><img src=\"/t5/image/serverpage/image-id/160498i9A3C92310924B297/image-size/medium?v=v2&amp;px=400\" role=\"button\" title=\"Member069143_0-1791443812715.png\" alt=\"Member069143_0-1791443812715.png\" li-image-url=\"https://community.infineon.com/t5/image/serverpage/image-id/160498i9A3C92310924B297?v=v2\" li-image-display-id=\"'160498i9A3C92310924B297'\" li-message-uid=\"'1276926'\" li-messages-message-image=\"true\" li-bindable=\"\" class=\"lia-media-image\" tabindex=\"0\" li-bypass-lightbox-when-linked=\"true\" li-use-hover-links=\"false\" li-compiled=\"true\"><!----></span></span></p>\n<p>&nbsp;</p>\n<p>It looks like 20721 is stuck after HCI_LE_Update_LL_Connection_Paramters</p>\n<p>Could&nbsp; you check and reproduce this issue on your side?</p>\n<p>Or this issue already has a solution, Please let me know.</p>\n<p>Thank you</p>\n<p>Regards</p>\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\n\t\t",
+        "state": "extracted",
+        "selector": "main .lia-message-view-wrapper .lia-message-body-content"
+      },
+      "collection_status": "complete",
+      "first_extracted_at": "2026-11-23T14:47:05.996+08:00",
+      "last_extracted_at": "2026-11-24T10:20:31.748+08:00"
+    },
+    {
+      "originating_page": 5,
+      "position": 2,
+      "topic": {
+        "value": "USB superspeed peripherals",
+        "state": "extracted"
+      },
+      "discussion_status": {
+        "value": null,
+        "state": "absent"
+      },
+      "title": {
+        "value": "CYUSB3014 GPIF II (FPGA-driven PCLK): tCO/tCFLG test load, PCLK input jitter, Tr/Tf in Table 11",
+        "state": "extracted"
+      },
+      "posted_date": {
+        "value": "22 Nov 2026",
+        "state": "extracted"
+      },
+      "author": {
+        "value": "Member053547",
+        "state": "extracted"
+      },
+      "discussion_url": {
+        "value": "https://community.infineon.com/t5/USB-superspeed-peripherals/CYUSB3014-GPIF-II-FPGA-driven-PCLK-tCO-tCFLG-test-load-PCLK-input-jitter-Tr-Tf/td-p/1292141",
+        "state": "extracted"
+      },
+      "exclude_from_digest": false,
+      "original_post": {
+        "text": "Hello team,\n\nThis follows up on my earlier thread about GPIF II timing at VIO1 = 1.8 V, which is now locked (https://community.infineon.com/t5/USB-superspeed-peripherals/CYUSB3014-GPIF-II-at-1-8-V-what-does-th...). Nikhil answered there that tDOH/tCOH hold at drive strength 3/4, that +0.3 V applies like -0.3 V, and that the tCO/tCFLG test load is 50 ohm. Thank you for that.\n\nDesign: CYUSB3014-BZXI, 32-bit synchronous Slave FIFO, VIO1 = 1.8 V, FPGA-driven PCLK at 80 MHz. Datasheet 001-52136.\n\n1. Test load for tCO and tCFLG: is the 50 ohm a resistor to ground, to VIO/2, or a 50 ohm transmission line with an open end? Is there a load capacitance as well? We need this to convert the datasheet delays to our actual board load.\n\n2. PCLK input jitter: Table 12 note 7 says PCLK jitter was measured with PCLK configured as an output. When an FPGA drives PCLK into FX3, is there a limit on period or cycle-to-cycle jitter, beyond tCLKH and tCLKL in Table 13?\n\n3. Tr/Tf in Table 11 (2.5 ns maximum): is this a limit on signals driven into FX3 inputs? Between which voltage levels is it measured? The table is titled \"at 100 MHz\": does the limit change at 80 MHz?\n\nThank you.",
+        "html": "\n\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t<p>Hello team,</p>\n<p>This follows up on my earlier thread about GPIF II timing at VIO1 = 1.8 V, which is now locked (<a href=\"https://community.infineon.com/t5/USB-superspeed-peripherals/CYUSB3014-GPIF-II-at-1-8-V-what-does-the-3-overshoot-undershoot-in-Table-11-mean/td-p/1287506\" target=\"_blank\">https://community.infineon.com/t5/USB-superspeed-peripherals/CYUSB3014-GPIF-II-at-1-8-V-what-does-th...</a>). Nikhil answered there that tDOH/tCOH hold at drive strength 3/4, that +0.3 V applies like -0.3 V, and that the tCO/tCFLG test load is 50 ohm. Thank you for that.</p>\n<p>Design: CYUSB3014-BZXI, 32-bit synchronous Slave FIFO, VIO1 = 1.8 V, FPGA-driven PCLK at 80 MHz. Datasheet 001-52136.</p>\n<p>1. Test load for tCO and tCFLG: is the 50 ohm a resistor to ground, to VIO/2, or a 50 ohm transmission line with an open end? Is there a load capacitance as well? We need this to convert the datasheet delays to our actual board load.</p>\n<p>2. PCLK input jitter: Table 12 note 7 says PCLK jitter was measured with PCLK configured as an output. When an FPGA drives PCLK into FX3, is there a limit on period or cycle-to-cycle jitter, beyond tCLKH and tCLKL in Table 13?</p>\n<p>3. Tr/Tf in Table 11 (2.5 ns maximum): is this a limit on signals driven into FX3 inputs? Between which voltage levels is it measured? The table is titled \"at 100 MHz\": does the limit change at 80 MHz?</p>\n<p>Thank you.</p>\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\n\t\t",
+        "state": "extracted",
+        "selector": "main .lia-message-view-wrapper .lia-message-body-content"
+      },
+      "collection_status": "complete",
+      "first_extracted_at": "2026-11-23T14:47:05.996+08:00",
+      "last_extracted_at": "2026-11-24T10:20:31.748+08:00"
+    },
+    {
+      "originating_page": 7,
+      "position": 8,
+      "topic": {
+        "value": "PSOC™ Control C3",
+        "state": "extracted"
+      },
+      "discussion_status": {
+        "value": null,
+        "state": "absent"
+      },
+      "title": {
+        "value": "PSC3M5: J-Link programming fails when alternating IAR and VS Code (ModusToolbox) - V9.94/V9.96 error, V9.36 OK",
+        "state": "extracted"
+      },
+      "posted_date": {
+        "value": "18 Nov 2026",
+        "state": "extracted"
+      },
+      "author": {
+        "value": "Member028769",
+        "state": "extracted"
+      },
+      "discussion_url": {
+        "value": "https://community.infineon.com/t5/PSOC-Control-C3/PSC3M5-J-Link-programming-fails-when-alternating-IAR-and-VS-Code-ModusToolbox-V9/td-p/1291553",
+        "state": "extracted"
+      },
+      "exclude_from_digest": false,
+      "original_post": {
+        "text": "Hello,\n\nI use a SEGGER J-Link with both IAR EWARM and VS Code (ModusToolbox) on the same PSOC Control C3 project. When I download the program with IAR first and then run make program in VS Code, the download fails with J-Link V9.94 and V9.96. With J-Link V9.36 it works.\n\nEnvironment\n\nKit: KIT_PSC3M5_CC2 (PSC3M5FDS2AFQ1), Life Cycle DEVELOPMENT, single bank mode\nSilicon 0xEE40, Family 0x118, Rev 0x11 (A0), ROM Boot 1.0.0.11542, Flash Boot 1.0.0.12031\nProbe: SEGGER J-Link Lite-XMC4200\nIAR EWARM 9.70.4 (IAR flash loader PSC3xxF.board)\nVS Code + ModusToolbox 3.9, recipe-make-cat1b 2.9.1, GCC_ARM, J-Link device \"PSC3xxF_tm\"\nProject: the standard ModusToolbox \"Hello World\" code example for KIT_PSC3M5_CC2 (mtb-example-ce240510-hello-world), unmodified. The same source is built with IAR and with GCC.\n\nHow the problem occurs\n\nThis can be reproduced with the standard Hello World example only, no custom code is needed.\n\nDownload the project with IAR EWARM (J-Link). -> OK, the program runs.\nIn VS Code, run make program TOOLCHAIN=GCC_ARM CONFIG=Debug (same source, built with GCC). -> Fails:\nComparing flash   [100%] Done.\nErasing flash     [100%] Done.\nProgramming flash [100%] Done.\n****** Error: Programming failed (error code = 1) for block @ address 0x32000200 (512)\nError while programming flash: Programming failed.\n\nWhat happens after the failure\n\nThe flash is left partly programmed. Starting a debug session in VS Code then stops with SIGTRAP and \"ARM M in lockup state\" (PC = 0xEFFFFFFE).\nJ-Link often cannot reset or erase the device any more (\"CPU is not halted\", \"Failed to preserve target RAM\") until the USB cable is re-plugged. So once it fails, it keeps failing.\nDownloading the same image again works only because J-Link skips programming when the flash contents already match. The problem appears whenever the flash content is different, e.g. when switching between IAR and VS Code builds.\n\nWhat I found\n\nWith V9.94/V9.96 the erase step treats the whole 256 KB bank as one sector and finishes in about 30 ms, but only the first 512-byte row (0x32000000-0x320001FF) is really erased. Writing 0x32000200 then fails.\nA full chip erase (~5 s) works, and programming succeeds after it.\nWith V9.36 (same probe, board and files) the same IAR -> VS Code sequence works every time, and the erase actually takes time:\nJ-Link: Flash download: Bank 1 @ 0x32000000: 1 range affected (32768 bytes)\nJ-Link: Flash download: Total: 3.615s (Erase: 1.190s, Program: 1.074s, Verify: 0.832s)\n\nWorkaround: Use J-Link V9.36 (set MTB_JLINK_DIR in the Makefile), or add a chip Erase before LoadFile in program.jlink.\n\nRequest: Please investigate this issue and take steps to ensure that the PSC3 flash algorithm is corrected in future releases of J-Link.\n\nThank you.",
+        "html": "\n\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t<p>Hello,</p>\n<p>I use a SEGGER J-Link with both <strong>IAR EWARM</strong> and <strong>VS Code (ModusToolbox)</strong> on the same PSOC Control C3 project. When I download the program with IAR first and then run <code>make program</code> in VS Code, the download fails with J-Link V9.94 and V9.96. With J-Link V9.36 it works.</p>\n<p><strong>Environment</strong></p>\n<ul>\n<li>Kit: KIT_PSC3M5_CC2 (PSC3M5FDS2AFQ1), Life Cycle DEVELOPMENT, single bank mode</li>\n<li>Silicon 0xEE40, Family 0x118, Rev 0x11 (A0), ROM Boot 1.0.0.11542, Flash Boot 1.0.0.12031</li>\n<li>Probe: SEGGER J-Link Lite-XMC4200</li>\n<li>IAR EWARM 9.70.4 (IAR flash loader PSC3xxF.board)</li>\n<li>VS Code + ModusToolbox 3.9, recipe-make-cat1b 2.9.1, GCC_ARM, J-Link device \"PSC3xxF_tm\"</li>\n<li>Project: the standard ModusToolbox \"Hello World\" code example for KIT_PSC3M5_CC2 (mtb-example-ce240510-hello-world), unmodified. The same source is built with IAR and with GCC.</li>\n</ul>\n<p><strong>How the problem occurs</strong></p>\n<p>This can be reproduced with the standard Hello World example only, no custom code is needed.</p>\n<ol>\n<li>Download the project with IAR EWARM (J-Link). -&gt; OK, the program runs.</li>\n<li>In VS Code, run <code>make program TOOLCHAIN=GCC_ARM CONFIG=Debug</code> (same source, built with GCC). -&gt; Fails:</li>\n</ol>\n<pre>Comparing flash   [100%] Done.\nErasing flash     [100%] Done.\nProgramming flash [100%] Done.\n****** Error: Programming failed (error code = 1) for block @ address 0x32000200 (512)\nError while programming flash: Programming failed.</pre>\n<p><strong>What happens after the failure</strong></p>\n<ul>\n<li>The flash is left partly programmed. Starting a debug session in VS Code then stops with SIGTRAP and \"ARM M in lockup state\" (PC = 0xEFFFFFFE).</li>\n<li>J-Link often cannot reset or erase the device any more (\"CPU is not halted\", \"Failed to preserve target RAM\") until the USB cable is re-plugged. So once it fails, it keeps failing.</li>\n<li>Downloading the same image again works only because J-Link skips programming when the flash contents already match. The problem appears whenever the flash content is different, e.g. when switching between IAR and VS Code builds.</li>\n</ul>\n<p><strong>What I found</strong></p>\n<ul>\n<li>With V9.94/V9.96 the erase step treats the whole 256 KB bank as one sector and finishes in about 30 ms, but only the first 512-byte row (0x32000000-0x320001FF) is really erased. Writing 0x32000200 then fails.</li>\n<li>A full chip erase (~5 s) works, and programming succeeds after it.</li>\n<li>With <strong>V9.36</strong> (same probe, board and files) the same IAR -&gt; VS Code sequence works every time, and the erase actually takes time:</li>\n</ul>\n<pre>J-Link: Flash download: Bank 1 @ 0x32000000: 1 range affected (32768 bytes)\nJ-Link: Flash download: Total: 3.615s (Erase: 1.190s, Program: 1.074s, Verify: 0.832s)</pre>\n<p><strong>Workaround</strong>: Use J-Link V9.36 (set <code>MTB_JLINK_DIR</code> in the Makefile), or add a chip <code>Erase</code> before <code>LoadFile</code> in program.jlink.</p>\n<p><strong>Request</strong>: Please investigate this issue and take steps to ensure that the PSC3 flash algorithm is corrected in future releases of J-Link.</p>\n<p>Thank you.</p>\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\n\t\t",
+        "state": "extracted",
+        "selector": "main .lia-message-view-wrapper .lia-message-body-content"
+      },
+      "collection_status": "complete",
+      "first_extracted_at": "2026-11-23T14:47:05.996+08:00",
+      "last_extracted_at": "2026-11-23T14:47:05.996+08:00"
+    }
+  ]
+}
